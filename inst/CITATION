@@ -1,0 +1,14 @@
+citHeader("To cite quantbayes in publications, use:")
+
+bibentry(
+  bibtype = "Article",
+  title = "A Bayesian model for quantifying genomic variant evidence sufficiency in Mendelian disease",
+  author = c(
+    person("The Quantitative Omics Epidemiology Group"),
+    person(given = "Dylan", family = "Lawless")
+  ),
+  year = "2025",
+  journal = "medRxiv",
+  doi = "10.64898/2025.12.02.25341503",
+  note = "Preprint"
+)
